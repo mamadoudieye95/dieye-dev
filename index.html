@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Developeur X — Portfolio</title>
+  <meta name="description" content="Portfolio développeur web — animations modernes" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-transparent fixed-top blur-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-code-slash text-primary display-6"></i> <span class="text-primary display-6">Portfolio</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#service">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero" class="hero-section container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="eyebrow" data-aos="fade-right"></div>
+        <h1 class="display-4 fw-bold mb-3" data-aos="fade-right" data-aos-delay="50">
+          Je suis <span class="text-gradient" id="typed-name">Mamadou</span>, <br />
+          <span class="d-inline-block" id="typed-job"></span>
+        </h1>
+        <p class="lead text-muted" data-aos="fade-right" data-aos-delay="100">
+          Développeur web passionné par les interfaces élégantes, performantes et animées.
+        </p>
+        <div class="d-flex align-items-center gap-3 mt-4" data-aos="fade-right" data-aos-delay="150">
+          <a href="#portfolio" class="btn btn-primary btn-lg">Voir mes projets</a>
+          <a href="#about" class="btn btn-outline-light btn-lg">En savoir plus</a>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll">
+          <i class="bi bi-arrow-down-circle-fill"></i>
+        </a>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-card" data-aos="zoom-in">
+          <img src="Mamadou.jpg" alt="Photo de profil" class="img-fluid rounded-4 hero-photo">
+          <div class="hero-side">
+            <div>
+              <h6 class="text-uppercase text-muted">À propos de moi</h6>
+              <p class="mb-2">J’adore créer des expériences web riches et accessibles.</p>
+              <a href="#about" class="link-arrow">En savoir plus</a>
+            </div>
+            <div class="socials d-flex gap-3">
+              <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6" data-aos="fade-up">
+        <h2 class="section-title">À propos</h2>
+        <p class="text-muted">
+          Passionné par le design et les technologies du web, j’ai commencé mon
+          parcours en autodidacte avant de me spécialiser dans le développement front-end. J’aime transformer des
+          maquettes en interfaces modernes, réactives et accessibles. Ma philosophie : écrire un code
+          clair, maintenable et centré sur l’expérience utilisateur.
+        </p>
+
+        <div class="d-grid gap-3 mt-4">
+          <div class="glass p-3">
+            <div class="d-flex justify-content-between">
+              <span>HTML / CSS</span>
+              <span>Expert</span>
+            </div>
+            <div class="progress mt-2">
+              <div class="progress-bar" style="width:90%"></div>
+            </div>
+          </div>
+          <div class="glass p-3">
+            <div class="d-flex justify-content-between">
+              <span>JavaScrip</span>
+              <span>Avancé</span>
+            </div>
+            <div class="progress mt-2">
+              <div class="progress-bar" style="width:85%"></div>
+            </div>
+          </div>
+          <div class="glass p-3">
+            <div class="d-flex justify-content-between">
+              <span>Wordpress</span>
+              <span>Avancé</span>
+            </div>
+            <div class="progress mt-2">
+              <div class="progress-bar" style="width:90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="about-card glass p-4 rounded-4">
+          <h5 class="mb-3">Ce que je propose</h5>
+          <ul class="list-unstyled v-list">
+            <li><i class="bi bi-check2-circle text-primary"></i> Design responsive et accessible</li>
+            <li><i class="bi bi-check2-circle text-primary"></i> Animations fluides et performantes</li>
+            <li><i class="bi bi-check2-circle text-primary"></i> SEO et bonnes pratiques</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary mt-2">Discutons de votre projet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="section container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+      <h2 class="section-title m-0">Portfolio</h2>
+      <div class="filter btn-group" role="group">
+        <button class="btn btn-outline-light active" data-filter="all">Tout</button>
+        <button class="btn btn-outline-light" data-filter="web">Web</button>
+        <button class="btn btn-outline-light" data-filter="app">App</button>
+
+      </div>
+    </div>
+    <div class="row g-4" id="portfolio-grid">
+      <!-- item -->
+      <div class="col-sm-6 col-lg-4" data-category="web" data-aos="zoom-in">
+        <div class="card project-card h-100">
+          <img src="une-jeune-fille-qui-lit-un-livre-de-litterature-pour-recueillir-des-citations-pour-son-essai-de-celibataire.jpg"
+            class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Site Education</h5>
+            <p class="card-text text-muted">Landing page animée avec Bootstrap.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <a href="https://bigmo.infinityfree.me/?i=1" class="link-arrow">Voir</a>
+            <div class="tags"><span class="tag">Bootstrap</span><span class="tag">GSAP</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4" data-category="web" data-aos="zoom-in">
+        <div class="card project-card h-100">
+          <img src="batiments-rouges-menages.jpg"
+            class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">centre de formation</h5>
+            <p class="card-text text-muted">Landing page animée avec Bootstrap .</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <a href="https://mamadoudieye95.github.io/projet2/" class="link-arrow">Voir</a>
+            <div class="tags"><span class="tag">Bootstrap</span><span class="tag">GSAP</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4" data-category="app" data-aos="zoom-in" data-aos-delay="50">
+        <div class="card project-card h-100">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1200&q=80&auto=format&fit=crop"
+            class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Dashboard analytics</h5>
+            <p class="card-text text-muted">Charts, dark mode, interactions complexes.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <a href="#" class="link-arrow">Voir</a>
+            <div class="tags"><span class="tag">SPA</span><span class="tag">Charts</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Service 1 -->
+  <section id="service" class="section container">
+    <div class="container">
+      <div class=" mb-4">
+        <h2 class="section-title">Services</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm p-3">
+            <h5 class="card-title">Développement Front-end</h5>
+            <p class="text-muted small mb-2">HTML / CSS / JavaScript / Bootstrap</p>
+            <div class="mb-2">Niveau : 95%</div>
+            <div class="progress mb-2">
+              <div class="progress-bar" role="progressbar" style="width:95%"></div>
+            </div>
+            <p class="card-text">Création de sites web modernes, intégration responsive, animations et performances
+              rapides.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm p-3">
+            <h5 class="card-title">UI / UX Design</h5>
+            <p class="text-muted small mb-2">Prototypage & Maquettes</p>
+            <div class="mb-2">Niveau : 70%</div>
+            <div class="progress mb-2">
+              <div class="progress-bar" role="progressbar" style="width:85%"></div>
+            </div>
+            <p class="card-text">Création d'interfaces attrayantes, structurées et adaptées aux besoins utilisateurs.
+            </p>
+          </div>
+        </div>
+        <!-- Service 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm p-3">
+            <h5 class="card-title">Maintenance & Optimisation</h5>
+            <p class="text-muted small mb-2">Support & Mise à jour</p>
+            <div class="mb-2">Niveau : 60%</div>
+            <div class="progress mb-2">
+              <div class="progress-bar" role="progressbar" style="width:80%"></div>
+            </div>
+            <p class="card-text">Amélioration continue, optimisation SEO, correction de bugs et assistance technique.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact" class="section container">
+    <div class="row g-5 align-items-stretch">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="section-title">Contact</h2>
+        <p class="text-muted">Discutons de votre idée. Réponse sous 24h.</p>
+        <div class="contact-card glass p-4 rounded-4 h-100">
+          <form id="contact-form" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Nom</label>
+                <input type="text" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="5" required></textarea>
+
+              </div>
+              <div class="col-12">
+                <a href="https://wa.me/221774069500?text=Bonjour%20je%20souhaite%20plus%20d'informations"
+                  class="btn btn-primary btn-lg w-100" target="_blank">
+                        Me contacter sur WhatsApp
+                </a>
+              </div>
+            </div>
+          </form>
+          <div id="form-status" class="mt-3 small"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="py-4 mt-5 border-top border-opacity-25">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <span class="small text-muted">© <span id="year"></span> Developeur X — Tous droits réservés.</span>
+      <div class="d-flex gap-3">
+        <a href="#" class="small link-offset-2">Mentions légales</a>
+        <a href="#" class="small link-offset-2">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
